@@ -1,0 +1,16 @@
+{
+  "hub_repo": "CometWorks/se1-pulsar-hub",
+  "hub_branch": "main",
+  "authors": ["DrummDrumm"],
+  "post_changes": true,
+  "plugins": [
+    {"name": "3D Star Map - SDX2",           "hub_file": "Protogen3DStarMap.xml",         "repo": "DrummDrumm/3d-Star-Map-SDX2"},
+    {"name": "Route Planner",  "hub_file": "SDX2_RoutePlanner.xml",         "repo": "DrummDrumm/SDX2-Route-Planner"},
+    {"name": "Camera Overlays",              "hub_file": "ProtogenCameraOverlays.xml",    "repo": "DrummDrumm/ProtogenCameraOverlays"},
+    {"name": "Damage Control",               "hub_file": "ProtogenDamageControl.xml",     "repo": "DrummDrumm/ProtogenDamageControl"},
+    {"name": "Docking Solutions",            "hub_file": "ProtogenDockingSolutions.xml",  "repo": "DrummDrumm/ProtogenDockingSolutions"},
+    {"name": "Suit HUD",                     "hub_file": "ProtogenSuitHud.xml",           "repo": "DrummDrumm/ProtogenSuitHud"},
+    {"name": "Virtual Displays",             "hub_file": "ProtogenVirtualDisplays.xml",   "repo": "DrummDrumm/ProtogenVirtualDisplays"},
+    {"name": "Ship Screens",                 "hub_file": "ProtogenShipScreens.xml",       "repo": "DrummDrumm/ProtogenShipScreens"}
+  ]
+}
