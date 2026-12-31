@@ -1,0 +1,53 @@
+{
+  "message_id": "1588249479210074121",
+  "plugins": {
+    "3D Star Map - SDX2": {
+      "live": "5f3ea6858cba2a6aab94d9beca53572b5f016fe8",
+      "prs": [
+        566
+      ]
+    },
+    "Route Planner": {
+      "live": "464c11e38f04503cae5661708b7bfaac19eff63b",
+      "prs": [
+        569
+      ]
+    },
+    "Camera Overlays": {
+      "live": "1203fe9786102d6c653b6f1cc3b0b8881e96793c",
+      "prs": [
+        568
+      ]
+    },
+    "Damage Control": {
+      "live": "bef173983c935d9d328539d020ce03ee84b50f61",
+      "prs": [
+        567
+      ]
+    },
+    "Docking Solutions": {
+      "live": "d2f8edd2b41faef0f777bc5b6e168f2f37f91c14",
+      "prs": [
+        565
+      ]
+    },
+    "Suit HUD": {
+      "live": "a4b74f53c8cd368e7edb54e4de365c37e72f7976",
+      "prs": [
+        562
+      ]
+    },
+    "Virtual Displays": {
+      "live": "cc0cca6aaa9437f0a45f3bb35cea0c24443b9b6b",
+      "prs": [
+        564
+      ]
+    },
+    "Ship Screens": {
+      "live": "06faf0a7d31042527b475beab3b876aad4e09c7f",
+      "prs": [
+        563
+      ]
+    }
+  }
+}
