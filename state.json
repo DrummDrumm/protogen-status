@@ -2,52 +2,36 @@
   "message_id": "1588249479210074121",
   "plugins": {
     "3D Star Map - SDX2": {
-      "live": "5f3ea6858cba2a6aab94d9beca53572b5f016fe8",
-      "prs": [
-        566
-      ]
+      "live": "b74fc66726a51d10d59210eb8f82f404e1d7a3ec",
+      "prs": []
     },
     "Route Planner": {
-      "live": "464c11e38f04503cae5661708b7bfaac19eff63b",
-      "prs": [
-        569
-      ]
+      "live": "282a7473b37c9b1cb57e21c9264881fe34cdd107",
+      "prs": []
     },
     "Camera Overlays": {
-      "live": "1203fe9786102d6c653b6f1cc3b0b8881e96793c",
-      "prs": [
-        568
-      ]
+      "live": "c758dae504297762a7f8c00aa97e1dead4885719",
+      "prs": []
     },
     "Damage Control": {
-      "live": "bef173983c935d9d328539d020ce03ee84b50f61",
-      "prs": [
-        567
-      ]
+      "live": "1dd4a4c7d1add87cf496747cdf840e8421d4ebe7",
+      "prs": []
     },
     "Docking Solutions": {
-      "live": "d2f8edd2b41faef0f777bc5b6e168f2f37f91c14",
-      "prs": [
-        565
-      ]
+      "live": "c8a258cc714be6f4e7063ac5b6b3f9e9095d7281",
+      "prs": []
     },
     "Suit HUD": {
-      "live": "a4b74f53c8cd368e7edb54e4de365c37e72f7976",
-      "prs": [
-        562
-      ]
+      "live": "e9b10b4f7ddfb7ccc0983518ff09f6a95853be48",
+      "prs": []
     },
     "Virtual Displays": {
-      "live": "cc0cca6aaa9437f0a45f3bb35cea0c24443b9b6b",
-      "prs": [
-        564
-      ]
+      "live": "d1ec6ab5adcecede7d31bef39cacf0fc5b28279f",
+      "prs": []
     },
     "Ship Screens": {
-      "live": "06faf0a7d31042527b475beab3b876aad4e09c7f",
-      "prs": [
-        563
-      ]
+      "live": "268c2d2c3ce5870211e976757571c6c6c221a522",
+      "prs": []
     }
   }
 }
